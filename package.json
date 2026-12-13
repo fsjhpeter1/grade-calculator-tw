@@ -1,0 +1,20 @@
+{
+  "name": "grade-calculator-tw",
+  "version": "0.1.0",
+  "description": "Weighted grade average, Taiwan letter grades, and target-score planning.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "keywords": [
+    "taiwan",
+    "grades",
+    "gpa",
+    "education"
+  ]
+}
